@@ -1,1 +1,1 @@
-Welcome to the screeps-test-server wiki!
+Welcome to the screeps-test-server Wiki!
